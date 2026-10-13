@@ -1,0 +1,22 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: Arial, sans-serif;
+}
+
+.banner {
+	display: flex;
+	align-items: center;
+	min-height: 160px;
+	padding: 24px 8%;
+	background-color: #1b1b1b;
+	color: #ffffff;
+}
+
+.banner h1 {
+	margin: 0;
+	font-size: 2rem;
+}
