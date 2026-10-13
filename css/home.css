@@ -1,22 +1,45 @@
 * {
-	box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 body {
-	margin: 0;
-	font-family: Arial, sans-serif;
+    margin: 0;
+    font-family: Arial, sans-serif;
 }
 
 .banner {
-	display: flex;
-	align-items: center;
-	min-height: 160px;
-	padding: 24px 8%;
-	background-color: #1b1b1b;
-	color: #ffffff;
+    display: flex;
+    align-items: center;
+    min-height: 160px;
+    padding: 24px 8%;
+    background-color: #1b1b1b;
+    color: #ffffff;
 }
 
 .banner h1 {
-	margin: 0;
-	font-size: 2rem;
+    margin: 0;
+    font-size: 2rem;
+}
+
+ul.menu {
+    display: flex;
+    flex-wrap: wrap;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #333;
+    position: relative;
+    top: 0;
+}
+
+li.menu a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 20px 32px;
+    text-decoration: none;
+}
+
+li.menu a:hover {
+    background-color: indianred;
 }
