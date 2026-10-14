@@ -11,14 +11,32 @@ body {
     display: flex;
     align-items: center;
     min-height: 160px;
-    padding: 24px 8%;
-    background-color: #2B7FFF;
+    padding: 24px clamp(8px, 2vw, 16px) 24px 8%;
+    background-color: #193CB8;
     color: #FFDF20;
+}
+
+.banner img {
+    width: min(160px, 20vw);
+    height: auto;
+    margin-left: auto;
+    flex-shrink: 0;
 }
 
 .banner h1 {
     margin: 0;
     font-size: 2rem;
+}
+
+main {
+    width: 100%;
+    padding: 0;
+    background-color: #193CB8;
+    color: #FFDF20;
+}
+
+main h1 {
+    margin-top: 0;
 }
 
 ul.menu {
@@ -27,7 +45,7 @@ ul.menu {
     list-style-type: none;
     margin: 0;
     padding: 0;
-    background-color: #2B7FFF;
+    background-color: #193CB8;
     position: relative;
     top: 0;
 }
@@ -77,7 +95,7 @@ li.menu a:hover,
     margin: 0;
     padding: 0;
     list-style: none;
-    background-color: #2B7FFF;
+    background-color: #193CB8;
     z-index: 1;
 }
 
