@@ -16,6 +16,11 @@ body {
     color: #FFDF20;
 }
 
+.banner h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
 .banner img {
     width: min(160px, 20vw);
     height: auto;
