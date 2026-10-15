@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+  min-height: 160px;
+  padding: 24px clamp(8px, 2vw, 16px) 24px 8%;
+  background-color: #193CB8;
+  color: #FFDF20;
+}
+
+.banner img {
+  width: min(160px, 20vw);
+  height: auto;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.banner h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+ul.menu {
+  display: flex;
+  flex-wrap: wrap;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #193CB8;
+  position: relative;
+  top: 0;
+}
+
+li.menu a,
+.submenu a {
+  display: block;
+  color: #FFDF20;
+  text-align: center;
+  padding: 20px 32px;
+  text-decoration: none;
+}
+
+li.menu a:hover,
+.submenu a:hover {
+  background-color: indianred;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown summary {
+  display: block;
+  color: #FFDF20;
+  text-align: center;
+  padding: 20px 32px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.dropdown summary::-webkit-details-marker {
+  display: none;
+}
+
+.dropdown summary:hover,
+.dropdown[open] summary {
+  background-color: indianred;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background-color: #193CB8;
+  z-index: 1;
+}
+
+.dropdown[open] .submenu {
+  display: block;
+}
+
+.submenu a {
+  white-space: nowrap;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #193CB8;
+  color: #FFDF20;
+}
+
+.table th,
+.table td {
+  padding: 20px 32px;
+  text-align: left;
+  border-top: 1px solid #FFDF20;
+}
+
+.table th {
+  font-size: 1.5rem;
+}
+
+.table tbody tr:hover {
+  background-color: indianred;
+}
