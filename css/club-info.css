@@ -114,6 +114,7 @@ li.menu a:hover,
   font-size: 1.5rem;
 }
 
-.table tbody tr:hover {
-  background-color: indianred;
+.board-members {
+  margin: 0;
+  padding-left: 1.25em;
 }
