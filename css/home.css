@@ -68,21 +68,16 @@ li.menu a:hover,
     position: relative;
 }
 
-.dropdown summary {
+.dropdown-label {
     display: block;
     color: #FFDF20;
     text-align: center;
     padding: 20px 32px;
     cursor: pointer;
-    list-style: none;
 }
 
-.dropdown summary::-webkit-details-marker {
-    display: none;
-}
-
-.dropdown summary:hover,
-.dropdown[open] summary {
+.dropdown-label:hover,
+.dropdown:focus-within .dropdown-label {
     background-color: indianred;
 }
 
@@ -99,7 +94,8 @@ li.menu a:hover,
     z-index: 1;
 }
 
-.dropdown[open] .submenu {
+.dropdown:hover .submenu,
+.dropdown:focus-within .submenu {
     display: block;
 }
 
