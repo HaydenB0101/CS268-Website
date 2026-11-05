@@ -9,7 +9,7 @@ if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
   document.body.setAttribute('data-theme', 'light');
 }
 
-toggleBtn.addEventListener('click', () => {
+toggleButton.addEventListener('click', () => {
   const currentTheme = document.body.getAttribute('data-theme');
   let newTheme = 'light';
 
