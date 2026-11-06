@@ -38,8 +38,19 @@
 
     <main >
       <h1>Welcome to Blugold Esports!</h1>
+      <button class="play-btn" id="openModalButton">Watch recent live stream</button>
+      <div class="modal-overlay" id="videoModal">
+        <div class="modal-container">
+          <button class="close-btn" id="closeModalBtn">&times;</button>
+          <video id="livestream" controls>
+            <source src="https://www.twitch.tv/videos/2913560849" type="video">
+            Your browser does not support the video.
+          </video>
+        </div>
+      </div>
     </main>
     <script src="./Lightdarkmode.js"></script>
+    <script src="./recentlivestream.js"></script>
   </body>
 
   <footer>
