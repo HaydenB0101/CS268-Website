@@ -42,10 +42,11 @@
       <div class="modal-overlay" id="videoModal">
         <div class="modal-container">
           <button class="close-btn" id="closeModalBtn">&times;</button>
-          <video id="livestream" controls>
-            <source src="https://www.twitch.tv/videos/2913560849" type="video">
-            Your browser does not support the video.
-          </video>
+          <iframe
+            src="https://twitch.tv/videos/2913560849"
+            style="witdth: 100%; aspect-ratio: 16/9; border: none;"
+            allowfullscreen>
+          </iframe>
         </div>
       </div>
     </main>
