@@ -14,7 +14,7 @@ if ($username === "" || $password === "") {
     exit("Username and password are required.");
 }
 
-// Query for the matching username
+// Query for username
 $sql = "SELECT id, username, password_hash 
         FROM users 
         WHERE username = :username";
@@ -27,7 +27,7 @@ $stmt->execute([
 
 $user = $stmt->fetch(PDO::FETCH_ASSOC);
 
-// Verify the password against its stored hash
+// Verify password
 if ($user && password_verify($password, $user["password_hash"])) {
 
     session_regenerate_id(true);

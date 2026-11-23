@@ -2,7 +2,7 @@
 $host = "localhost";
 $dbname = "login_system";
 $dbuser = "root";
-$dbpass = ""; // Default XAMPP configuration
+$dbpass = "";
 
 try {
     $pdo = new PDO(
