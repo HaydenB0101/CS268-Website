@@ -1,44 +1,73 @@
+<html>
+<head>
+
+<title>Database Set Up</title>
+</head>
+<body>
+
 <?php
-session_start();
+//connect to mysql
 
-require "db.php";
-
-if ($_SERVER["REQUEST_METHOD"] !== "POST") {
-    exit("Invalid request.");
+$servername = "localhost";
+$username = "root";
+$password = "";
+//disable mysqli error report
+mysqli_report(MYSQLI_REPORT_OFF);
+// Create connection
+//i here means improved
+$conn = new mysqli($servername, $username, $password);
+// Check connection
+if ($conn->connect_error){
+    //Print a message and terminate the current script:
+    die("Connection failed: ".$conn->connect_error);
 }
 
-$username = trim($_POST["username"] ?? "");
-$password = $_POST["password"] ?? "";
+$sql = "CREATE DATABASE user_system";
 
-if ($username === "" || $password === "") {
-    exit("Username and password are required.");
+if ($conn->query($sql) === TRUE) {
+    echo "Database created successfully"."<br>";
+} 
+else {
+    echo "Error creating database: " . $conn->error."<br>";
 }
 
-// Query for username
-$sql = "SELECT id, username, password_hash 
-        FROM users 
-        WHERE username = :username";
+$sql = "USE user_system;";
 
-$stmt = $pdo->prepare($sql);
-
-$stmt->execute([
-    "username" => $username
-]);
-
-$user = $stmt->fetch(PDO::FETCH_ASSOC);
-
-// Verify password
-if ($user && password_verify($password, $user["password_hash"])) {
-
-    session_regenerate_id(true);
-
-    $_SESSION["user_id"] = $user["id"];
-    $_SESSION["username"] = $user["username"];
-
-    header("Location: dashboard.php");
-    exit;
-
-} else {
-    echo "Invalid username or password.";
+if ($conn->query($sql) === TRUE) {
+    echo "Database changed successfully"."<br>";
+} 
+else {
+    echo "Error changing database: " . $conn->error."<br>";
 }
-?>
+
+$sql = "CREATE TABLE users (userID INT NOT NULL PRIMARY KEY AUTO_INCREMENT, username VARCHAR(50) NOT NULL UNIQUE, password VARCHAR(255) NOT NULL);";
+
+if ($conn->query($sql) === TRUE) {
+    echo "Table created successfully"."<br>";
+} 
+else {
+    echo "Error creating table: " . $conn->error."<br>";
+}
+
+$username = "bob123";
+$password = "abcde";
+$password = password_hash($password, PASSWORD_DEFAULT);
+
+$sql = "INSERT INTO users(userID, username, password) VALUES (100001, '$username', '$password')";
+$result = $conn->query($sql);
+
+if ($result) {
+    echo "New record created successfully"."<br>";
+} 
+else {
+    echo "Error: " . $sql . "<br>" . mysqli_error($conn)."<br>";
+}
+
+echo "Create Database and Table successfully"."<br>";
+$conn->close(); 
+?> 
+
+<a href="Login.php">Link back to login page</a>
+
+</body>
+</html>

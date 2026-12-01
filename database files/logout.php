@@ -1,10 +1,22 @@
+<html>
+<head>
+
+<title>
+</title>
+</head>
+<body>
+<p>Logged Out!</p>
 <?php
 session_start();
 
-$_SESSION = [];
+//unset all the session variables
+$_SESSION = array();
 
 session_destroy();
 
-header("Location: index.html");
-exit;
+echo "Log out successfully"."<br>";
+
 ?>
+<a href="index.php">link to index</a><br><br>
+</body>
+</html>
