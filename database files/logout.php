@@ -9,9 +9,8 @@
 <?php
 session_start();
 
-//unset all the session variables
+//remove session
 $_SESSION = array();
-
 session_destroy();
 
 echo "Log out successfully"."<br>";
