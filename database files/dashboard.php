@@ -19,6 +19,9 @@ if (!isset($_SESSION["user_id"])) {
 
     <p>You successfully logged in.</p>
 
+    <a href="../members/teams.php">My Teams</a>
+    <a href="../members/schedule.php">Practice Schedule</a>
+
     <a href="logout.php">Logout</a>
 
 </body>
