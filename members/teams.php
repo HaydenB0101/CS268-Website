@@ -137,7 +137,7 @@ $myTeamIds = array_column($stmt->get_result()->fetch_all(MYSQLI_ASSOC), "teamID"
     </main>
 
     <footer>
-      <p>&copy; 2024 Blugold Esports</p>
+      <p>&copy; 2026 Blugold Esports</p>
     </footer>
     <script src="../Lightdarkmode.js"></script>
   </body>
