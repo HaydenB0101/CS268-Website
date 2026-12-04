@@ -66,7 +66,7 @@ echo "Create Database and Table successfully"."<br>";
 $conn->close(); 
 ?> 
 
-<a href="Login.php">Link back to login page</a>
+<a href="../index.html">Link back to login page</a>
 
 </body>
 </html>
