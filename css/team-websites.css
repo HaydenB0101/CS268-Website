@@ -26,7 +26,12 @@ main {
     color: #FFDF20;
 }
 
-[data-theme="dark"] {
+[data-theme="dark"],
+[data-theme="dark"] .banner,
+[data-theme="dark"] ul.menu,
+[data-theme="dark"] .submenu,
+[data-theme="dark"] main,
+[data-theme="dark"] .table {
     background-color: #121212;
-    text-color: #f5f5f5;
+    color: #f5f5f5;
 }
